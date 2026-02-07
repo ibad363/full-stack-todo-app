@@ -1,0 +1,14 @@
+apiVersion: v2
+name: aura-task-db
+description: A Helm chart for Aura Task Database (PostgreSQL)
+type: application
+version: 1.0.0
+appVersion: "15"
+keywords:
+  - postgresql
+  - database
+  - todo
+  - aura-task
+maintainers:
+  - name: Aura Task Team
+home: https://github.com/ibad363/hackathon-2-todo

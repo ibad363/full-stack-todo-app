@@ -1,0 +1,14 @@
+apiVersion: v2
+name: aura-task-backend
+description: A Helm chart for Aura Task Backend (FastAPI)
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords:
+  - fastapi
+  - backend
+  - todo
+  - aura-task
+maintainers:
+  - name: Aura Task Team
+home: https://github.com/ibad363/hackathon-2-todo
